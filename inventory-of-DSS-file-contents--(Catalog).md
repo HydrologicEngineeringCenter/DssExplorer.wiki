@@ -20,3 +20,8 @@ public DSSPathCollection GetCondensedPathNames(bool includeRecordType=false);
 ```
 
 
+Below is an image from the CatalogExplorer example program that displays the record type (using DSSPathcollection.ToDataTable() method)
+
+![image](https://user-images.githubusercontent.com/4818531/65195434-224ae900-da34-11e9-920e-f3fb29589ee2.png)
+
+
