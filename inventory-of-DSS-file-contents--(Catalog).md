@@ -14,6 +14,7 @@ public DSSPathCollection GetPathNamesOfDSSFile(bool sorted = false);
 /// Gives condensed path names of the DSS File.  Condensed means that for every path name that has equal everything but D part, merge it into one path. 
 /// Will always give the path names sorted.
 /// </summary>
+/// <param name="includeRecordType"includeRecordType>set to true to get record type</param>
 /// <returns></returns>
 public DSSPathCollection GetCondensedPathNames(bool includeRecordType=false);
 ```
