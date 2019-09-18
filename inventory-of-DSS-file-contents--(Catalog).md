@@ -1,5 +1,5 @@
 
-The DSSReader has a two methods to get an inventory of DSS files:
+The DSSReader has a two methods to get an inventory of the contents of a DSS file:
 
 
 ```cs
