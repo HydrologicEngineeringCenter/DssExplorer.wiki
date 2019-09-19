@@ -15,13 +15,17 @@ public DSSPathCollection GetPathNamesOfDSSFile(bool sorted = false);
 /// Will always give the path names sorted.
 /// </summary>
 /// <param name="includeRecordType"includeRecordType>set to true to get record type</param>
+/// <param name="headerInfo">include Units, and Data type from the Header</param>
+/// <param name="locationInfo">include </param>
 /// <returns></returns>
-public DSSPathCollection GetCondensedPathNames(bool includeRecordType=false);
+public DSSPathCollection GetCondensedPathNames(bool includeRecordType = false, bool headerInfo = false, bool locationInfo = false)
+
 ```
 
 
 Below is an image from the CatalogExplorer example program that displays the record type (using DSSPathcollection.ToDataTable() method)
 
-![image](https://user-images.githubusercontent.com/4818531/65195434-224ae900-da34-11e9-920e-f3fb29589ee2.png)
+![image](https://user-images.githubusercontent.com/4818531/65283881-ff304000-daec-11e9-8fec-fc7bd06effbc.png)
+
 
 
