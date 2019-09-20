@@ -17,7 +17,7 @@ DSS stores all data under a path like  '/MISSISSIPPI/ST. LOUIS/FLOW//1Day/OBS/'.
 |C|Parameter|Flow|
 |D|Block Date| 01Jan2001|
 |E|Interval| 1Second, 1Hour, 6Hour, 1Day, 1Month, 1Year, IR-Day, Ir-Month, Ir-Year, Ir-Decade, Ir-Century|
-|F|Version|
+|F|Version|Observed, edited, v1 |
 
 
 The example intervals starting with Ir- are for irregular interval time series.
