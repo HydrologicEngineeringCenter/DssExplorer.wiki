@@ -1,6 +1,14 @@
-Welcome to the dotnet-dss-examples wiki!
+# Contents
 
-This document is for .net programmers accessing HEC DSS files using the DSSIO and Hec.DSS assemblies.
+This document is for .net programmers accessing HEC DSS files using the DSSIO.dll and Hec.DSS.dll assemblies.
+
+[About DSS](about-dss)
+
+[Time Series Data](time-series-data)
+
+[Paired Data such as Rating Tables](paired-data)
+
+[Grids](grids)
 
 The DSSReader and DSSWriter classes are designed to simplify reading and writing dss files using .net languages.  
 
@@ -17,26 +25,4 @@ DateTime conversions between .net and DSS
 	
 
 
-TimeSeries data
 
-```csharp
-string path = "/MISSISSIPPI/ST. LOUIS/FLOW//1Day/OBS/";
-            using (DSSReader r = new DSSReader("sample7.dss"))
-            {
-                DateTime t1 = DateTime.Parse("1861-01-02");
-                DateTime t2 = DateTime.Parse("1861-01-18");
-
-                var s = r.GetTimeSeries(path, t1, t2);
-
-                var loc = s.LocationInformation;
-
-                Console.WriteLine(loc.CoordinateID);
-                Console.WriteLine(loc.XOrdinate);
-                Console.WriteLine(loc.YOrdinate);
-                Console.WriteLine(loc.ZOrdiante);
-
-                var dt = s.ToDataTable();
-                
-            }
-            
-```
