@@ -1,4 +1,28 @@
 
+## What is inside a DSS file?
+
+A key part of a DSS file is the Catalog.  A Catalog is an inventory or dynamic 'index' to the contents of a DSS file.
+The DSSReader class is used to query the Catalog. For example the following code from the [examples](https://github.com/HydrologicEngineeringCenter/dotnet-dss-examples/blob/master/WpfCatalogExplorer/MainWindow.xaml.cs) allows a user to select a *.dss file and displays the condensed catalog in a  User Interface.
+
+
+```cs
+ private void MenuItem_Click(object sender, RoutedEventArgs e)
+        {
+            OpenFileDialog dlg = new OpenFileDialog();
+            dlg.Filter = "DSS files|*.dss";
+            if (dlg.ShowDialog() == true)
+            {
+                using (DSSReader r = new DSSReader(dlg.FileName))
+                {
+                    DSSPathCollection paths = r.GetCondensedPathNames(true,true,true);
+                    grid1.DataTable = paths.ToDataTable();
+                }
+
+            }
+        }
+```
+
+
 The DSSReader has a two methods to get an inventory of the contents of a DSS file:
 
 
