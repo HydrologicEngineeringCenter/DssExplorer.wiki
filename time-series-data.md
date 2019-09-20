@@ -1,7 +1,7 @@
 
 DSS supports both Regular and Irregular interval Time Series data.
 
-Regular interval data must have a consistent time step.  A data set that has exactly one value per day is regular interval time series with an interval of 1 day.   In the DSS convention the D part would be '1Day' like in  '/MISSISSIPPI/ST. LOUIS/FLOW//1Day/OBS/'
+Regular interval data must have a consistent time step.  A data set that has exactly one value per day is regular interval time series with an interval of 1 day.   In the DSS convention the E part would be '1Day' like in  '/MISSISSIPPI/ST. LOUIS/FLOW//1Day/OBS/'
 
 
 
