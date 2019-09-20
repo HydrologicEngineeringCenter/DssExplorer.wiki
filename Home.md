@@ -4,6 +4,8 @@ This document is for .net programmers accessing HEC DSS files using the DSSIO.dl
 
 [About DSS](about-dss)
 
+[inventory of a DSS file](wiki/inventory-of-DSS-file-contents--(Catalog))
+
 [Time Series Data](time-series-data)
 
 [Paired Data such as Rating Tables](paired-data)
