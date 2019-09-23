@@ -7,7 +7,9 @@ Regular interval data must have a consistent time step.  A data set that has exa
 
 # How do I read TimeSeries data from a DSS file?
 
-The example below shows how to read time series data (January 2 to January 18) in 1861 from the file sample7.dss.  The specific data being read is specified by the path '/MISSISSIPPI/ST. LOUIS/FLOW//1Day/OBS/' .  In this example the D part is empty, so there are two consecutive slashes. 
+The example below shows how to read time series data (January 2 to January 18) in 1861 from the file sample7.dss.  The specific data being read is specified by the path '/MISSISSIPPI/ST. LOUIS/FLOW//1Day/OBS/' .  In this example the D part is empty for the purpose of querying. (there are two consecutive slashes).    Data is read using the DSSReader.GetTimeSeries method.
+
+
 
 ```csharp
 string path = "/MISSISSIPPI/ST. LOUIS/FLOW//1Day/OBS/";
