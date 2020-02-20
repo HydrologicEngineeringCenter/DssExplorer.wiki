@@ -1,6 +1,6 @@
 # Contents
 
-This document is for .net programmers accessing HEC DSS files using the DSSIO.dll and Hec.DSS.dll assemblies.
+This document is for .net programmers accessing HEC DSS files using the Hec.dss.dll and Hec.Dss.Native.dll assemblies.
 
 [About DSS](about-dss)
 
